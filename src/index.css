@@ -158,3 +158,6 @@
 .animate-pulse-arcade {
   animation: pulseArcade 1.4s steps(2, end) infinite;
 }
+
+/* Accessibilite mobile : le pinch zoom reste possible sur la surface de jeu. */
+canvas, .touch-none { touch-action: pinch-zoom !important; }
